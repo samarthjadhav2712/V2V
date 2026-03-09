@@ -166,8 +166,8 @@ const Hero = () => {
   const mockY = useTransform(scrollY, [0, 400], [0, 60]);
 
   return (
-    <section className="pt-28 pb-0 bg-white text-center overflow-hidden">
-      <div className="max-w-4xl mx-auto px-6">
+    <section className="pt-24 sm:pt-28 pb-0 bg-white text-center overflow-hidden">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6">
         {/* Badge */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -185,7 +185,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight mb-6"
+          className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight mb-6"
           style={{ fontFamily: "'Sora', sans-serif" }}
         >
           The AI Data Analyst<br />
@@ -197,7 +197,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-lg text-gray-500 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-base sm:text-lg text-gray-500 max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed px-2"
         >
           Upload your data, speak or type your question in any language, and get
           instant charts, insights and predictions. No SQL. No coding.
@@ -222,9 +222,9 @@ const Hero = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.9, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
         style={{ y: mockY }}
-        className="max-w-5xl mx-auto px-6"
+        className="max-w-5xl mx-auto px-3 sm:px-6"
       >
-        <div className="rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-gradient-to-br from-teal-100 via-blue-50 to-indigo-100 p-3">
+        <div className="rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-gradient-to-br from-teal-100 via-blue-50 to-indigo-100 p-2 sm:p-3">
           <div className="bg-white rounded-xl overflow-hidden shadow-inner">
             {/* Mock window bar */}
             <div className="flex items-center gap-2 px-4 py-3 bg-gray-50 border-b border-gray-100">
@@ -237,9 +237,9 @@ const Hero = () => {
               </div>
             </div>
             {/* Mock body */}
-            <div className="flex h-80">
+            <div className="flex h-56 sm:h-80">
               {/* Sidebar */}
-              <div className="w-48 border-r border-gray-100 p-4 hidden sm:block">
+              <div className="w-48 border-r border-gray-100 p-4 hidden md:block">
                 <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3">Workspace</p>
                 {["New Chat", "Sales Analysis", "Forecasting", "Data Sources"].map((item, i) => (
                   <div key={i} className={`flex items-center gap-2 px-2 py-2 rounded-lg mb-1 text-sm ${i === 1 ? "bg-blue-50 text-blue-700 font-medium" : "text-gray-600 hover:bg-gray-50"}`}>
@@ -297,7 +297,6 @@ const HowItWorks = () => {
             { label: "XLSX", color: "bg-green-100 text-green-700", icon: <FileSpreadsheet size={18} /> },
             { label: "CSV", color: "bg-blue-100 text-blue-700", icon: <Table size={18} /> },
             { label: "SQLite", color: "bg-orange-100 text-orange-700", icon: <Database size={18} /> },
-            { label: "PDF", color: "bg-red-100 text-red-700", icon: <FileSpreadsheet size={18} /> },
           ].map((f, i) => (
             <motion.div
               key={i}
@@ -351,16 +350,16 @@ const HowItWorks = () => {
   ];
 
   return (
-    <section className="py-24 bg-white">
-      <div className="max-w-6xl mx-auto px-6">
-        <FadeIn className="text-center mb-16">
-          <h2 className="text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
+    <section className="py-16 sm:py-24 bg-white">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <FadeIn className="text-center mb-10 sm:mb-16">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
             Add data, ask questions
           </h2>
-          <p className="text-lg text-gray-500">Ask for what you want and V2V analyzes the data for you</p>
+          <p className="text-sm sm:text-lg text-gray-500">Ask for what you want and V2V analyzes the data for you</p>
         </FadeIn>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
           {steps.map((s, i) => (
             <FadeIn key={i} delay={i * 0.12}>
               <div className="bg-gray-50 border border-gray-100 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
@@ -463,16 +462,16 @@ const UseCases = () => {
   ];
 
   return (
-    <section className="py-24 bg-gray-50">
-      <div className="max-w-6xl mx-auto px-6">
-        <FadeIn className="text-center mb-16">
-          <h2 className="text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
+    <section className="py-16 sm:py-24 bg-gray-50">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <FadeIn className="text-center mb-10 sm:mb-16">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
             A V2V for every job
           </h2>
-          <p className="text-lg text-gray-500">Trusted by analysts, managers, and business owners alike</p>
+          <p className="text-sm sm:text-lg text-gray-500">Trusted by analysts, managers, and business owners alike</p>
         </FadeIn>
 
-        <div className="grid md:grid-cols-3 gap-5">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5">
           {cases.map((c, i) => (
             <FadeIn key={i} delay={i * 0.08}>
               <div className="bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group">
@@ -565,17 +564,17 @@ const Features = () => {
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section className="py-28 bg-gray-50 relative overflow-hidden">
+    <section className="py-16 sm:py-28 bg-gray-50 relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 pointer-events-none">
       </div>
-      <div className="max-w-6xl mx-auto px-6 relative">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 relative">
         {/* Header */}
-        <FadeIn className="text-center mb-16">
-          <h2 className="text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
+        <FadeIn className="text-center mb-10 sm:mb-16">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 mb-4" style={{ fontFamily: "'Sora', sans-serif" }}>
             Everything you need to understand your data
           </h2>
-          <p className="text-lg text-gray-500 max-w-xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-lg text-gray-500 max-w-xl mx-auto leading-relaxed">
             Powerful features built for non-technical users who still demand professional-grade insights.
           </p>
         </FadeIn>
@@ -630,8 +629,8 @@ const Features = () => {
 };
 
 const Footer = () => (
-  <footer className="bg-gray-950 border-t border-gray-800 py-6">
-    <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+  <footer className="bg-gray-950 border-t border-gray-800 py-5 sm:py-6">
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
       {/* Logo */}
       <div className="flex items-center gap-2">
         <div className="w-6 h-6 rounded-md bg-blue-600 flex items-center justify-center">
